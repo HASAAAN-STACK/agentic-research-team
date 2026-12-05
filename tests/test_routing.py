@@ -21,3 +21,10 @@ def test_revision_cap_ends_loop():
 
 def test_json_parsing_handles_fences():
     assert _json('```json\n{"plan": ["a", "b"]}\n```') == {"plan": ["a", "b"]}
+
+
+def test_html_to_text_strips_markup_and_scripts():
+    from agents.tools import html_to_text
+
+    raw = "<html><script>var x=1;</script><body><h1>Title</h1><p>Hello &amp; welcome</p></body></html>"
+    assert html_to_text(raw) == "Title Hello & welcome"
