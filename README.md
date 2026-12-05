@@ -9,7 +9,9 @@ Give it any topic and four cooperating AI agents produce a structured, cited res
 | ✍️ **Writer** | Turns the notes into a markdown report with an executive summary and inline citations |
 | 🧐 **Critic** | Reviews the draft, then approves it, sends it back for rewriting, or asks for more research |
 
-**Stack:** Python · LangGraph · LangChain tool calling · OpenAI-compatible LLMs · Tavily web search · Streamlit
+**Stack:** Python · LangGraph · LangChain tool calling · OpenAI-compatible LLMs · Tavily / DuckDuckGo web search · Streamlit
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HASAAAN-STACK/agentic-research-team/blob/main/notebooks/colab_demo.ipynb) **Try it with no API keys:** the Colab notebook runs a local Ollama model (`qwen2.5:7b`, tool calling) on a free T4 GPU and searches with DuckDuckGo. Without `TAVILY_API_KEY` the project falls back to DuckDuckGo automatically.
 
 ## Architecture
 
